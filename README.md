@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
-- **Mazzy Star** - *[Fade Into You](https://www.last.fm/music/Mazzy+Star/_/Fade+Into+You)*
-- **Pavement** - *[Harness Your Hopes - b-side](https://www.last.fm/music/Pavement/_/Harness+Your+Hopes+-+b-side)*
-- **The Smiths** - *[Please, Please, Please, Let Me Get What I Want - 2011 Remaster](https://www.last.fm/music/The+Smiths/_/Please,+Please,+Please,+Let+Me+Get+What+I+Want+-+2011+Remaster)*
-- **Mac DeMarco** - *[No Other Heart](https://www.last.fm/music/Mac+DeMarco/_/No+Other+Heart)*
-- **Geese** - *[Au Pays du Cocaine](https://www.last.fm/music/Geese/_/Au+Pays+du+Cocaine)*
+- **Mac DeMarco** - *[20190724](https://www.last.fm/music/Mac+DeMarco/_/20190724)*
+- **TV Girl** - *[Summer 2000 Baby](https://www.last.fm/music/TV+Girl/_/Summer+2000+Baby)*
+- **Frank Sinatra** - *[The Girl From Ipanema - 2008 Remastered](https://www.last.fm/music/Frank+Sinatra/_/The+Girl+From+Ipanema+-+2008+Remastered)*
+- **Charli xcx** - *[Girl, so confusing featuring lorde](https://www.last.fm/music/Charli+xcx/_/Girl,+so+confusing+featuring+lorde)*
+- **Tame Impala** - *[On Track](https://www.last.fm/music/Tame+Impala/_/On+Track)*
 
 # 📀 Top Albums
 
