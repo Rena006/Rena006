@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
+- **The Drums** - *[Money](https://www.last.fm/music/The+Drums/_/Money)*
+- **Oliver Tree** - *[Alien Boy](https://www.last.fm/music/Oliver+Tree/_/Alien+Boy)*
+- **Oliver Tree** - *[Jerk](https://www.last.fm/music/Oliver+Tree/_/Jerk)*
+- **Oliver Tree** - *[Jerk](https://www.last.fm/music/Oliver+Tree/_/Jerk)*
 - **Candelabro** - *[Fracaso](https://www.last.fm/music/Candelabro/_/Fracaso)*
-- **Troye Sivan** - *[She’s the Best](https://www.last.fm/music/Troye+Sivan/_/She%E2%80%99s+the+Best)*
-- **Mac DeMarco** - *[20190724](https://www.last.fm/music/Mac+DeMarco/_/20190724)*
-- **TV Girl** - *[Summer 2000 Baby](https://www.last.fm/music/TV+Girl/_/Summer+2000+Baby)*
-- **Frank Sinatra** - *[The Girl From Ipanema - 2008 Remastered](https://www.last.fm/music/Frank+Sinatra/_/The+Girl+From+Ipanema+-+2008+Remastered)*
 
 # 📀 Top Albums
 
