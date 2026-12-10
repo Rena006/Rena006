@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
-- **Frank Ocean** - *[Super Rich Kids](https://www.last.fm/music/Frank+Ocean/_/Super+Rich+Kids)*
-- **Kanye West** - *[Father Stretch My Hands Pt. 1](https://www.last.fm/music/Kanye+West/_/Father+Stretch+My+Hands+Pt.+1)*
-- **Aphex Twin** - *[Ageispolis](https://www.last.fm/music/Aphex+Twin/_/Ageispolis)*
-- **Aphex Twin** - *[Pulsewidth](https://www.last.fm/music/Aphex+Twin/_/Pulsewidth)*
-- **Aphex Twin** - *[Xtal](https://www.last.fm/music/Aphex+Twin/_/Xtal)*
+- **TV Girl** - *[Lovers Rock](https://www.last.fm/music/TV+Girl/_/Lovers+Rock)*
+- **Cocteau Twins** - *[Cherry-Coloured Funk](https://www.last.fm/music/Cocteau+Twins/_/Cherry-Coloured+Funk)*
+- **Sade** - *[Kiss Of Life](https://www.last.fm/music/Sade/_/Kiss+Of+Life)*
+- **Jeff Buckley** - *[Mojo Pin](https://www.last.fm/music/Jeff+Buckley/_/Mojo+Pin)*
+- **Chris Isaak** - *[Wicked Game](https://www.last.fm/music/Chris+Isaak/_/Wicked+Game)*
 
 # 📀 Top Albums
 
