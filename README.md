@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
+- **Japanese Breakfast** - *[Kokomo, IN](https://www.last.fm/music/Japanese+Breakfast/_/Kokomo,+IN)*
+- **Estelle** - *[American Boy](https://www.last.fm/music/Estelle/_/American+Boy)*
+- **Oliver Tree** - *[Cowboys Don’t Cry](https://www.last.fm/music/Oliver+Tree/_/Cowboys+Don%E2%80%99t+Cry)*
 - **TV Girl** - *[Lovers Rock](https://www.last.fm/music/TV+Girl/_/Lovers+Rock)*
 - **Cocteau Twins** - *[Cherry-Coloured Funk](https://www.last.fm/music/Cocteau+Twins/_/Cherry-Coloured+Funk)*
-- **Sade** - *[Kiss Of Life](https://www.last.fm/music/Sade/_/Kiss+Of+Life)*
-- **Jeff Buckley** - *[Mojo Pin](https://www.last.fm/music/Jeff+Buckley/_/Mojo+Pin)*
-- **Chris Isaak** - *[Wicked Game](https://www.last.fm/music/Chris+Isaak/_/Wicked+Game)*
 
 # 📀 Top Albums
 
