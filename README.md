@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
-- **Japanese Breakfast** - *[Kokomo, IN](https://www.last.fm/music/Japanese+Breakfast/_/Kokomo,+IN)*
+- **2Pac** - *[All Eyez on Me (ft. Big Syke)](https://www.last.fm/music/2Pac/_/All+Eyez+on+Me+(ft.+Big+Syke))*
+- **2Pac** - *[Hit 'Em Up - Single Version](https://www.last.fm/music/2Pac/_/Hit+%27Em+Up+-+Single+Version)*
 - **Estelle** - *[American Boy](https://www.last.fm/music/Estelle/_/American+Boy)*
+- **Oliver Tree** - *[Jerk](https://www.last.fm/music/Oliver+Tree/_/Jerk)*
 - **Oliver Tree** - *[Cowboys Don’t Cry](https://www.last.fm/music/Oliver+Tree/_/Cowboys+Don%E2%80%99t+Cry)*
-- **TV Girl** - *[Lovers Rock](https://www.last.fm/music/TV+Girl/_/Lovers+Rock)*
-- **Cocteau Twins** - *[Cherry-Coloured Funk](https://www.last.fm/music/Cocteau+Twins/_/Cherry-Coloured+Funk)*
 
 # 📀 Top Albums
 
