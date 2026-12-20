@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
-- **2Pac** - *[All Eyez on Me (ft. Big Syke)](https://www.last.fm/music/2Pac/_/All+Eyez+on+Me+(ft.+Big+Syke))*
-- **2Pac** - *[Hit 'Em Up - Single Version](https://www.last.fm/music/2Pac/_/Hit+%27Em+Up+-+Single+Version)*
-- **Estelle** - *[American Boy](https://www.last.fm/music/Estelle/_/American+Boy)*
-- **Oliver Tree** - *[Jerk](https://www.last.fm/music/Oliver+Tree/_/Jerk)*
-- **Oliver Tree** - *[Cowboys Don’t Cry](https://www.last.fm/music/Oliver+Tree/_/Cowboys+Don%E2%80%99t+Cry)*
+- **PinkPantheress** - *[Illegal](https://www.last.fm/music/PinkPantheress/_/Illegal)*
+- **MGMT** - *[Me and Michael](https://www.last.fm/music/MGMT/_/Me+and+Michael)*
+- **Pet Shop Boys** - *[This Must Be the Place I Waited Years to Leave - 2018 Remaster](https://www.last.fm/music/Pet+Shop+Boys/_/This+Must+Be+the+Place+I+Waited+Years+to+Leave+-+2018+Remaster)*
+- **Pixies** - *[Here Comes Your Man](https://www.last.fm/music/Pixies/_/Here+Comes+Your+Man)*
+- **New Order** - *[Bizarre Love Triangle - 2024 Digital Master](https://www.last.fm/music/New+Order/_/Bizarre+Love+Triangle+-+2024+Digital+Master)*
 
 # 📀 Top Albums
 
