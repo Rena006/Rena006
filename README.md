@@ -5,11 +5,11 @@ Software Engineer - Devops - K8s - Cloud
 <!-- LASTFM:START -->
 # 🎶 Last.fm Scrobbles
 
-- **PinkPantheress** - *[Illegal](https://www.last.fm/music/PinkPantheress/_/Illegal)*
-- **MGMT** - *[Me and Michael](https://www.last.fm/music/MGMT/_/Me+and+Michael)*
-- **Pet Shop Boys** - *[This Must Be the Place I Waited Years to Leave - 2018 Remaster](https://www.last.fm/music/Pet+Shop+Boys/_/This+Must+Be+the+Place+I+Waited+Years+to+Leave+-+2018+Remaster)*
-- **Pixies** - *[Here Comes Your Man](https://www.last.fm/music/Pixies/_/Here+Comes+Your+Man)*
-- **New Order** - *[Bizarre Love Triangle - 2024 Digital Master](https://www.last.fm/music/New+Order/_/Bizarre+Love+Triangle+-+2024+Digital+Master)*
+- **Geese** - *[Half Real](https://www.last.fm/music/Geese/_/Half+Real)*
+- **Geese** - *[100 Horses](https://www.last.fm/music/Geese/_/100+Horses)*
+- **Geese** - *[Islands of Men](https://www.last.fm/music/Geese/_/Islands+of+Men)*
+- **Geese** - *[Getting Killed](https://www.last.fm/music/Geese/_/Getting+Killed)*
+- **Geese** - *[Husbands](https://www.last.fm/music/Geese/_/Husbands)*
 
 # 📀 Top Albums
 
